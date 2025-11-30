@@ -1,0 +1,218 @@
+﻿<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karidesli Pad Thai — Tarihçesi, Lezzeti ve Yapılışı</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg1: #573627;
+    --bg2: #3b241a;
+    --accent: #f2dbc8;
+    --soft: #fff1e5;
+  }
+
+  *{ box-sizing: border-box; }
+
+  body{
+    margin:0;
+    font-family: Inter, 'Noto Serif JP', serif;
+    background: linear-gradient(160deg, var(--bg1), var(--bg2));
+    color: var(--accent);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container{ max-width: 1000px; margin: 36px auto; padding: 20px; }
+
+  header{
+    display:flex; justify-content:space-between; align-items:center;
+    flex-wrap:wrap; margin-bottom:30px;
+  }
+
+  header h1{
+    margin:0;
+    font-size:40px;
+    font-weight:900;
+    font-family:'Noto Serif JP', serif;
+    color: var(--accent);
+    text-shadow: 0 0 8px rgba(255,230,200,0.25);
+  }
+
+  nav{ display:flex; gap:18px; }
+  nav a{ color:var(--accent); font-weight:500; opacity:0.95; text-decoration:none; }
+
+  .hero{
+    display:flex; flex-wrap:wrap; align-items:center;
+    gap:20px; margin-bottom:26px;
+  }
+
+  .bubble{
+    background: rgba(255,255,255,0.05);
+    padding:20px;
+    border-radius:16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.45);
+  }
+
+  .hero-text{ flex:1; min-width:280px; }
+  .hero-text h2{
+    margin:0 0 10px 0;
+    font-size:34px;
+    color:var(--accent);
+    text-shadow:0 0 8px rgba(255,230,200,0.18);
+  }
+
+  .hero-media{ flex:1; min-width:280px; display:flex; justify-content:center; }
+  .hero-media img{
+    width:100%; max-width:520px;
+    border-radius:16px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+  }
+
+  section{ margin-bottom:36px; }
+  section h3{
+    font-size:26px;
+    margin:0 0 12px 0;
+    color:var(--accent);
+    text-shadow:0 0 10px rgba(255,230,200,0.18);
+  }
+
+  p, li{ color:var(--soft); line-height:1.7; }
+
+  ul{ margin-left:20px; }
+  ol{ margin-left:20px; }
+
+  /* Galeri */
+  .gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+    gap:18px;
+    margin-top:10px;
+  }
+
+  .gallery img{
+    width:100%; border-radius:12px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.55);
+    transition:transform .25s ease, filter .25s ease;
+  }
+  .gallery img:hover{
+    transform:scale(1.03);
+    filter:brightness(1.05);
+  }
+
+  /* Video */
+  .video-container{
+    position:relative;
+    padding-bottom:56.25%;
+    height:0;
+    overflow:hidden;
+    border-radius:14px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.6);
+    margin-top:18px;
+  }
+  .video-container iframe{
+    position:absolute; top:0; left:0;
+    width:100%; height:100%;
+    border:0;
+  }
+
+  @media (max-width:720px){
+    .hero{ flex-direction:column-reverse; }
+  }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <header>
+    <h1>Karidesli Pad Thai</h1>
+    <nav>
+      <a href="#history">Tarihçe</a>
+      <a href="#culture">Kültür</a>
+      <a href="#recipe">Yapılışı</a>
+      <a href="#gallery">Galeri</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text bubble">
+      <h2>Karidesli Pad Thai</h2>
+      <p>Pad Thai, Tayland mutfağının dünya çapında bilinen,
+      tatlı–ekşi–tuzlu–acı dengesiyle ünlü en özel noodle yemeklerinden biridir.</p>
+    </div>
+
+    <div class="hero-media">
+      <img src="https://i.ibb.co/JRt6ZgzT/padthai1.jpg" alt="Pad Thai">
+    </div>
+  </section>
+
+  <div class="video-container">
+    <iframe src="https://streamable.com/e/vkzxkp" allowfullscreen></iframe>
+  </div>
+
+  <section id="history" class="bubble">
+    <h3>🕰️ Tarihçesi</h3>
+    <p>Pad Thai, 2. Dünya Savaşı döneminde Tayland’da pirinç kıtlığı yaşanırken
+    hükümetin pirinç eriştesini teşvik etmesiyle ortaya çıkmıştır.</p>
+    <p>Karidesli versiyonu Tayland’ın kıyı bölgelerinde en popüler halidir.</p>
+  </section>
+
+  <section id="culture" class="bubble">
+    <h3>🌶️ Lezzet Profili</h3>
+    <ul>
+      <li><strong>Tatlı:</strong> Palm sugar</li>
+      <li><strong>Ekşi:</strong> Tamarind</li>
+      <li><strong>Tuzlu:</strong> Balık sosu</li>
+      <li><strong>Acı:</strong> Kırmızı biber</li>
+    </ul>
+  </section>
+
+  <section id="recipe" class="bubble">
+    <h3>👩‍🍳 Yapılışı</h3>
+
+    <p><strong>Malzemeler</strong></p>
+    <ul>
+      <li>200 g pirinç eriştesi</li>
+      <li>200 g karides</li>
+      <li>2 yumurta</li>
+      <li>1 su bardağı fasulye filizi</li>
+      <li>2 dal taze soğan</li>
+      <li>1/4 su bardağı fıstık (ezilmiş)</li>
+      <li>2 yemek kaşığı yağ</li>
+    </ul>
+
+    <p><strong>Sos:</strong></p>
+    <ul>
+      <li>2 YK tamarind</li>
+      <li>1.5 YK balık sosu</li>
+      <li>1.5 YK palm sugar</li>
+      <li>1 çay kaşığı pul biber</li>
+    </ul>
+
+    <h4 style="margin-top:12px; color:var(--accent);">Hazırlanışı</h4>
+    <ol>
+      <li>Pirinç eriştesini 20–25 dakika ılık suda bekletin.</li>
+      <li>Sosu bir kasede karıştırın.</li>
+      <li>Karidesleri yüksek ateşte 1–2 dakika pişirin.</li>
+      <li>Yumurtayı pişirin ve kenara alın.</li>
+      <li>Erişteleri yumurtayla karıştırın.</li>
+      <li>Sosu dökün ve yüksek ateşte çevirin.</li>
+      <li>Karidesleri ekleyin; taze soğan ve filiz ekleyin.</li>
+    </ol>
+  </section>
+
+  <section id="gallery" class="bubble">
+    <h3>📸 Galeri</h3>
+    <div class="gallery">
+      <img src="https://i.ibb.co/JRt6ZgzT/padthai1.jpg" alt="Pad Thai 1">
+      <img src="https://i.ibb.co/TBHCmXQZ/padthai2.jpg" alt="Pad Thai 2">
+      <img src="https://i.ibb.co/4wd0436F/padthai3.jpg" alt="Pad Thai 3">
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
